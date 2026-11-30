@@ -1,0 +1,8 @@
+{
+  "name": "kikeba",
+  "version": "0.1.0",
+  "description": "社内 FAQ の原文だけで質問に答え、答えられない質問は窓口に回して FAQ に足す候補として記録する 1 枚の HTML",
+  "license": "MIT",
+  "private": true,
+  "scripts": { "test": "node tests/run.js" }
+}
